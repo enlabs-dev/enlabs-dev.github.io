@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tutorial e Documentação do WebMemory | EN Labs</title>
+    <meta
+      name="description"
+      content="Guia completo do WebMemory: instalação, autorização de sites, notas de página, site e globais, checklists, lembretes, histórico e backups JSON."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EN Labs" />
+    <meta property="og:title" content="Tutorial e Documentação do WebMemory | EN Labs" />
+    <meta
+      property="og:description"
+      content="Aprenda passo a passo como utilizar todos os recursos disponíveis no WebMemory v0.3.4."
+    />
+    <meta property="og:url" content="https://enlabs-dev.github.io/webmemory/ajuda/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tutorial e Documentação do WebMemory | EN Labs" />
+    <meta
+      name="twitter:description"
+      content="Documentação oficial da extensão WebMemory v0.3.4 desenvolvida pela EN Labs."
+    />
+    <link rel="canonical" href="https://enlabs-dev.github.io/webmemory/ajuda/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://enlabs-dev.github.io/webmemory/ajuda/?lang=pt-BR" />
+    <link rel="alternate" hreflang="en" href="https://enlabs-dev.github.io/webmemory/ajuda/?lang=en" />
+    <link rel="alternate" hreflang="es" href="https://enlabs-dev.github.io/webmemory/ajuda/?lang=es" />
+    <link rel="alternate" hreflang="x-default" href="https://enlabs-dev.github.io/webmemory/ajuda/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('enlabs-theme') || 'light';
+          var dark =
+            pref === 'dark' ||
+            (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

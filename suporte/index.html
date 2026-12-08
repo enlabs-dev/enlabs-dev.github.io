@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suporte — EN Labs</title>
+    <meta
+      name="description"
+      content="Central de suporte da EN Labs. Consulte a documentação, prepare relatos de problemas ou sugestões de melhoria sem envio automático de dados."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EN Labs" />
+    <meta property="og:title" content="Suporte — EN Labs" />
+    <meta
+      property="og:description"
+      content="Central de suporte da EN Labs. Prepare relatos estruturados localmente ou consulte a documentação do WebMemory."
+    />
+    <meta property="og:url" content="https://enlabs-dev.github.io/suporte/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Suporte — EN Labs" />
+    <meta
+      name="twitter:description"
+      content="Central de suporte da EN Labs para o WebMemory e produtos futuros."
+    />
+    <link rel="canonical" href="https://enlabs-dev.github.io/suporte/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://enlabs-dev.github.io/suporte/?lang=pt-BR" />
+    <link rel="alternate" hreflang="en" href="https://enlabs-dev.github.io/suporte/?lang=en" />
+    <link rel="alternate" hreflang="es" href="https://enlabs-dev.github.io/suporte/?lang=es" />
+    <link rel="alternate" hreflang="x-default" href="https://enlabs-dev.github.io/suporte/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('enlabs-theme') || 'light';
+          var dark =
+            pref === 'dark' ||
+            (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

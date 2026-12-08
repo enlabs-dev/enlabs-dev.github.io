@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EN Labs — Tecnologia que simplifica sua rotina</title>
+    <meta
+      name="description"
+      content="Estúdio independente de desenvolvimento de extensões para navegadores, softwares e ferramentas digitais de produtividade. Conheça o WebMemory."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EN Labs" />
+    <meta property="og:title" content="EN Labs — Tecnologia que simplifica sua rotina" />
+    <meta
+      property="og:description"
+      content="Estúdio independente de desenvolvimento de extensões para navegadores, softwares e ferramentas digitais de produtividade. Conheça o WebMemory."
+    />
+    <meta property="og:url" content="https://enlabs-dev.github.io/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="EN Labs — Tecnologia que simplifica sua rotina" />
+    <meta
+      name="twitter:description"
+      content="Estúdio independente de desenvolvimento de extensões para navegadores, softwares e ferramentas digitais de produtividade."
+    />
+    <link rel="canonical" href="https://enlabs-dev.github.io/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://enlabs-dev.github.io/?lang=pt-BR" />
+    <link rel="alternate" hreflang="en" href="https://enlabs-dev.github.io/?lang=en" />
+    <link rel="alternate" hreflang="es" href="https://enlabs-dev.github.io/?lang=es" />
+    <link rel="alternate" hreflang="x-default" href="https://enlabs-dev.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('enlabs-theme') || 'light';
+          var dark =
+            pref === 'dark' ||
+            (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "EN Labs",
+        "url": "https://enlabs-dev.github.io/",
+        "description": "Estúdio independente de desenvolvimento de extensões para navegadores, softwares e ferramentas digitais de produtividade."
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

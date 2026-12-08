@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebMemory — Notas em Sites, Lembretes e Checklists | EN Labs</title>
+    <meta
+      name="description"
+      content="Crie notas flutuantes, checklists e lembretes diretamente nos sites que você utiliza. Armazenamento local, sem cadastro obrigatório. Versão 0.3.4."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EN Labs" />
+    <meta property="og:title" content="WebMemory — Notas em Sites, Lembretes e Checklists | EN Labs" />
+    <meta
+      property="og:description"
+      content="Adicione notas flutuantes, organize tarefas e programe lembretes sem sair dos seus sites favoritos. Armazenamento local e acesso antecipado gratuito."
+    />
+    <meta property="og:url" content="https://enlabs-dev.github.io/webmemory/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WebMemory — Notas em Sites, Lembretes e Checklists" />
+    <meta
+      name="twitter:description"
+      content="Suas notas. Suas tarefas. Sua web. Extensão de produtividade com armazenamento local desenvolvida pela EN Labs."
+    />
+    <link rel="canonical" href="https://enlabs-dev.github.io/webmemory/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://enlabs-dev.github.io/webmemory/?lang=pt-BR" />
+    <link rel="alternate" hreflang="en" href="https://enlabs-dev.github.io/webmemory/?lang=en" />
+    <link rel="alternate" hreflang="es" href="https://enlabs-dev.github.io/webmemory/?lang=es" />
+    <link rel="alternate" hreflang="x-default" href="https://enlabs-dev.github.io/webmemory/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('enlabs-theme') || 'light';
+          var dark =
+            pref === 'dark' ||
+            (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "WebMemory – Notas em Sites, Lembretes e Checklists",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Chrome, Chromium",
+        "softwareVersion": "0.3.4",
+        "inLanguage": "pt-BR",
+        "description": "Extensão de produtividade para criar notas flutuantes, checklists e lembretes diretamente nos sites autorizados, com armazenamento local no navegador.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "EN Labs",
+          "url": "https://enlabs-dev.github.io/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Changelog do WebMemory — Histórico de Atualizações | EN Labs</title>
+    <meta
+      name="description"
+      content="Acompanhe a evolução do WebMemory da versão 0.1 até a v0.3.4 Early Access, com foco em confiabilidade, privacidade e refinamento visual."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EN Labs" />
+    <meta property="og:title" content="Changelog do WebMemory — Histórico de Atualizações | EN Labs" />
+    <meta
+      property="og:description"
+      content="Linha do tempo oficial das versões implementadas do WebMemory pela EN Labs."
+    />
+    <meta property="og:url" content="https://enlabs-dev.github.io/webmemory/changelog/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Changelog do WebMemory | EN Labs" />
+    <meta
+      name="twitter:description"
+      content="Histórico de atualizações reais do WebMemory da v0.1 até a v0.3.4."
+    />
+    <link rel="canonical" href="https://enlabs-dev.github.io/webmemory/changelog/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://enlabs-dev.github.io/webmemory/changelog/?lang=pt-BR" />
+    <link rel="alternate" hreflang="en" href="https://enlabs-dev.github.io/webmemory/changelog/?lang=en" />
+    <link rel="alternate" hreflang="es" href="https://enlabs-dev.github.io/webmemory/changelog/?lang=es" />
+    <link rel="alternate" hreflang="x-default" href="https://enlabs-dev.github.io/webmemory/changelog/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('enlabs-theme') || 'light';
+          var dark =
+            pref === 'dark' ||
+            (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

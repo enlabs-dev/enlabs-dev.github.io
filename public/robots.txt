@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Atualize o domínio abaixo após definir o endereço final de publicação
+Sitemap: https://enlabs-dev.github.io/sitemap.xml
