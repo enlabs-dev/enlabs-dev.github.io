@@ -1,5 +1,6 @@
 import React, {useMemo, useState} from 'react';
-import {ArrowRight, Search} from 'lucide-react';
+import {ArrowRight, Search, ExternalLink} from 'lucide-react';
+import {webMemoryProduct} from '../config/site';
 import type {DocTopic} from '../i18n/types';
 import {useI18n} from '../i18n/context';
 import {Breadcrumbs, Button, EmptyState, LinkButton, Notice} from '../components/ui/Primitives';
@@ -191,6 +192,13 @@ export function DocsPage() {
                             <li key={idx}>{step}</li>
                           ))}
                         </ol>
+                      )}
+
+                      {topic.id === 'instalacao' && webMemoryProduct.chromeWebStoreUrl && (
+                        <LinkButton to={webMemoryProduct.chromeWebStoreUrl} external variant="primary" size="md" className="mt-5">
+                          {t.common.installCws}
+                          <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                        </LinkButton>
                       )}
 
                       {topic.note && (

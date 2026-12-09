@@ -93,15 +93,15 @@ npm run preview
 
 ---
 
-## Lista de informações pendentes antes da publicação
+## Configuração de produção
 
-Preencha os campos abaixo antes de publicar em produção e submeter o WebMemory na Chrome Web Store:
+O WebMemory v0.3.4 está publicado em acesso antecipado; a configuração atual está descrita abaixo.
 
 1. **Arquivo `src/config/site.ts`**:
    - `siteConfig.domain`: já configurado para `https://enlabs-dev.github.io`.
    - `siteConfig.contact.externalFormUrl` *(opcional)*: informar caso deseje vincular um serviço externo de formulário no futuro.
-   - `productsConfig[0].chromeWebStoreUrl`: preencher com o link oficial do WebMemory assim que publicado na Chrome Web Store (troca automaticamente o botão de "Em breve na Chrome Web Store" para "Instalar na Chrome Web Store").
-   - `productsConfig[0].chromeWebStoreSupportUrl`: preencher com o link da aba de suporte da extensão na Chrome Web Store quando publicada.
+   - `productsConfig[0].chromeWebStoreUrl`: link oficial já configurado.
+   - `productsConfig[0].chromeWebStoreSupportUrl`: link de suporte configurado; confirme o funcionamento na loja.
 
 2. **Domínio nos arquivos estáticos de SEO**:
    - Domínio já atualizado nos arquivos:
@@ -116,4 +116,4 @@ Preencha os campos abaixo antes de publicar em produção e submeter o WebMemory
 
 ## Publicação inicial — enlabs-dev.github.io
 
-Envie o conteúdo deste ZIP para a raiz do repositório público `enlabs-dev/enlabs-dev.github.io`, incluindo `.github/workflows/deploy.yml`. Em Settings > Pages, escolha GitHub Actions. Depois execute Deploy EN Labs to GitHub Pages na aba Actions, se necessário. O workflow usa Node 24, npm install (o projeto não contém lockfile) e VITE_BASE_PATH=/ . Os links de instalação e suporte da loja permanecem vazios até a publicação do WebMemory. A compilação não foi validada localmente por indisponibilidade do registro npm. Confira o nome legal já presente no projeto antes de publicar, pois o repositório é público.
+Envie o conteúdo deste ZIP para a raiz do repositório público `enlabs-dev/enlabs-dev.github.io`, incluindo `.github/workflows/deploy.yml`. Em Settings > Pages, escolha GitHub Actions. Depois execute Deploy EN Labs to GitHub Pages na aba Actions, se necessário. O workflow usa Node 24, npm install (o projeto não contém lockfile) e VITE_BASE_PATH=/ . Os links de instalação, suporte e avaliações da loja estão configurados. A compilação não foi validada localmente por indisponibilidade do registro npm. Confira o nome legal já presente no projeto antes de publicar, pois o repositório é público.

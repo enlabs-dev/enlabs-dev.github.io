@@ -60,6 +60,7 @@ export interface Dictionary {
     extensionLanguageNoticeBody: string;
     comingSoonCws: string;
     installCws: string;
+    reviewCws: string;
     backToHome: string;
     notFoundTitle: string;
     notFoundDescription: string;

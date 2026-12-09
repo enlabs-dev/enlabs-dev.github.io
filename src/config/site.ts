@@ -1,10 +1,7 @@
 /**
  * Centralized configuration for EN Labs and its products.
  *
- * BEFORE PUBLISHING TO PRODUCTION:
- * Update the remaining pending fields marked with [PENDING] below:
- * 2. products[0].chromeWebStoreUrl -> Official Chrome Web Store listing URL once published.
- * 3. products[0].chromeWebStoreSupportUrl -> Official Chrome Web Store support tab URL once published.
+ * WebMemory 0.3.4 is publicly listed in the Chrome Web Store.
  */
 
 export type Locale = 'pt-BR' | 'en' | 'es';
@@ -25,6 +22,7 @@ export interface ProductConfig {
   chromeWebStoreUrl: string;
   /** Leave empty ('') while extension is in draft on Chrome Web Store */
   chromeWebStoreSupportUrl: string;
+  chromeWebStoreReviewsUrl: string;
 }
 
 export const siteConfig = {
@@ -65,10 +63,9 @@ export const productsConfig: ProductConfig[] = [
     docsRoute: '/webmemory/ajuda/',
     changelogRoute: '/webmemory/changelog/',
     privacyRoute: '/webmemory/privacidade/',
-    /** [PENDING] Add official Chrome Web Store URL after review approval */
-    chromeWebStoreUrl: '',
-    /** [PENDING] Add official Chrome Web Store support URL after review approval */
-    chromeWebStoreSupportUrl: '',
+    chromeWebStoreUrl: 'https://chromewebstore.google.com/detail/dobhibdbdgnbefdpmikcbolahgbdjcbp',
+    chromeWebStoreSupportUrl: 'https://chromewebstore.google.com/detail/dobhibdbdgnbefdpmikcbolahgbdjcbp/support',
+    chromeWebStoreReviewsUrl: 'https://chromewebstore.google.com/detail/dobhibdbdgnbefdpmikcbolahgbdjcbp/reviews',
   },
 ];
 

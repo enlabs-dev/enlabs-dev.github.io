@@ -57,7 +57,8 @@ export const es: Dictionary = {
     extensionLanguageNoticeBody:
       'Este sitio institucional está disponible en portugués, inglés y español. La interfaz de la extensión WebMemory en la versión 0.3.4 está disponible actualmente en portugués de Brasil.',
     comingSoonCws: 'Próximamente en Chrome Web Store',
-    installCws: 'Instalar en Chrome Web Store',
+    installCws: 'Instalar gratis',
+    reviewCws: 'Valorar en Chrome Web Store',
     backToHome: 'Volver al inicio',
     notFoundTitle: 'Página no encontrada',
     notFoundDescription:
@@ -531,7 +532,7 @@ export const es: Dictionary = {
         title: 'Instalación de la extensión',
         summary: 'Cómo instalar WebMemory en navegadores compatibles con Chrome Web Store.',
         paragraphs: [
-          'WebMemory está diseñado para navegadores basados en Chromium (como Google Chrome y compatibles). Una vez publicada oficialmente en Chrome Web Store, podrás instalarla directamente desde la tienda.',
+          'WebMemory está disponible gratis en Chrome Web Store para Google Chrome y navegadores compatibles.',
         ],
         steps: [
           'Abre la ficha oficial de WebMemory en Chrome Web Store.',
@@ -539,7 +540,7 @@ export const es: Dictionary = {
           'Revisa los permisos solicitados y confirma la instalación.',
           'Sigue el tutorial inicial integrado para dar los primeros pasos.',
         ],
-        note: 'Mientras WebMemory v0.3.4 permanezca en borrador, el botón oficial mostrará "Próximamente en Chrome Web Store".',
+        note: 'La versión 0.3.4 está publicada en acceso anticipado. La interfaz de la extensión está en portugués de Brasil.',
       },
       {
         id: 'fixar-icone',
@@ -780,7 +781,7 @@ export const es: Dictionary = {
       downloadedMessage: 'Archivo .txt generado y descargado localmente.',
       officialChannelButton: 'Abrir canal oficial de soporte',
       officialChannelPending:
-        'El canal directo de correo se activará en la configuración oficial antes de la publicación. Mientras tanto, copia el reporte o guarda el archivo .txt.',
+        'Si el canal de soporte no está disponible, copia el reporte o guarda el archivo .txt.',
       validationTitleRequired: 'Indica un título antes de copiar o descargar.',
       validationDescRequired: 'Completa la descripción antes de copiar o descargar.',
       validationBrowserRequired: 'Selecciona el navegador utilizado.',

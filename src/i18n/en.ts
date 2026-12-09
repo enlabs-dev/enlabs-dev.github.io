@@ -57,7 +57,8 @@ export const en: Dictionary = {
     extensionLanguageNoticeBody:
       'This website is available in Portuguese, English, and Spanish. The WebMemory browser extension interface in version 0.3.4 is currently available in Brazilian Portuguese.',
     comingSoonCws: 'Coming soon on Chrome Web Store',
-    installCws: 'Install on Chrome Web Store',
+    installCws: 'Install for free',
+    reviewCws: 'Review on Chrome Web Store',
     backToHome: 'Back to home',
     notFoundTitle: 'Page not found',
     notFoundDescription:
@@ -531,7 +532,7 @@ export const en: Dictionary = {
         title: 'Installing the extension',
         summary: 'How to install WebMemory on Chrome Web Store compatible browsers.',
         paragraphs: [
-          'WebMemory is built for Chromium-based browsers (such as Google Chrome and compatible browsers). Once the official Chrome Web Store listing is live, installation will happen directly from the store.',
+          'WebMemory is available for free on the Chrome Web Store for Google Chrome and compatible browsers.',
         ],
         steps: [
           'Open the official WebMemory listing on the Chrome Web Store.',
@@ -539,7 +540,7 @@ export const en: Dictionary = {
           'Review the requested permissions and confirm installation.',
           'Follow the built-in onboarding tutorial to configure your first note.',
         ],
-        note: 'While WebMemory v0.3.4 remains in draft on the store, the official install button is labeled "Coming soon on Chrome Web Store".',
+        note: 'Version 0.3.4 is publicly available in Early Access. The extension interface is in Brazilian Portuguese.',
       },
       {
         id: 'fixar-icone',
@@ -780,7 +781,7 @@ export const en: Dictionary = {
       downloadedMessage: 'Local .txt file generated and downloaded.',
       officialChannelButton: 'Open official support channel',
       officialChannelPending:
-        'The direct support email channel will be activated in site configuration before launch. Meanwhile, copy the report or save the .txt file.',
+        'If the support channel is unavailable, copy the report or save the .txt file.',
       validationTitleRequired: 'Please enter a report title before copying or downloading.',
       validationDescRequired: 'Please enter a description before copying or downloading.',
       validationBrowserRequired: 'Please select your browser.',

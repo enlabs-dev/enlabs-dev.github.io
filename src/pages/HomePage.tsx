@@ -1,5 +1,5 @@
 import React from 'react';
-import {ArrowRight, BookOpen} from 'lucide-react';
+import {ArrowRight, BookOpen, ExternalLink} from 'lucide-react';
 import {productsConfig} from '../config/site';
 import {useI18n} from '../i18n/context';
 import {HomeHeroComposition, WebMemoryProductCardVisual} from '../components/WebMemoryVisuals';
@@ -81,7 +81,13 @@ export function HomePage() {
                     </p>
 
                     <div className="mt-7 flex flex-wrap items-center gap-4">
-                      <LinkButton to={product.route} variant="primary" size="md">
+                      {product.chromeWebStoreUrl && (
+                        <LinkButton to={product.chromeWebStoreUrl} external variant="primary" size="md">
+                          {t.common.installCws}
+                          <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                        </LinkButton>
+                      )}
+                      <LinkButton to={product.route} variant={product.chromeWebStoreUrl ? 'secondary' : 'primary'} size="md">
                         {t.home.products.webMemoryCta}
                         <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </LinkButton>

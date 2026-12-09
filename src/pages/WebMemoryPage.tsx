@@ -215,6 +215,12 @@ export function WebMemoryPage() {
               <LinkButton to="/webmemory/changelog/" variant="secondary" size="md">
                 {t.webmemory.earlyAccess.changelogCta}
               </LinkButton>
+              {isPublished && webMemoryProduct.chromeWebStoreReviewsUrl && (
+                <LinkButton to={webMemoryProduct.chromeWebStoreReviewsUrl} external variant="secondary" size="md">
+                  {t.common.reviewCws}
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </LinkButton>
+              )}
             </div>
           </div>
         </div>

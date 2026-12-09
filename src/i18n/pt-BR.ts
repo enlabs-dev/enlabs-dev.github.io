@@ -57,7 +57,8 @@ export const ptBR: Dictionary = {
     extensionLanguageNoticeBody:
       'Este site institucional está disponível em português, inglês e espanhol. A interface da extensão WebMemory na versão 0.3.4 está disponível em português do Brasil.',
     comingSoonCws: 'Em breve na Chrome Web Store',
-    installCws: 'Instalar na Chrome Web Store',
+    installCws: 'Instalar gratuitamente',
+    reviewCws: 'Avaliar na Chrome Web Store',
     backToHome: 'Voltar para o início',
     notFoundTitle: 'Página não encontrada',
     notFoundDescription:
@@ -531,7 +532,7 @@ export const ptBR: Dictionary = {
         title: 'Instalação da extensão',
         summary: 'Como obter e ativar o WebMemory em navegadores compatíveis com a Chrome Web Store.',
         paragraphs: [
-          'O WebMemory foi projetado para navegadores baseados em Chromium (como Google Chrome e compatíveis). Assim que a publicação oficial na Chrome Web Store estiver ativa, a instalação será feita diretamente pela loja.',
+          'O WebMemory está disponível gratuitamente na Chrome Web Store para Google Chrome e navegadores compatíveis.',
         ],
         steps: [
           'Acesse a página oficial do WebMemory na Chrome Web Store.',
@@ -539,7 +540,7 @@ export const ptBR: Dictionary = {
           'Revise as permissões solicitadas e confirme a instalação.',
           'Após concluir, o tutorial inicial ajudará na configuração dos primeiros passos.',
         ],
-        note: 'Enquanto o WebMemory v0.3.4 permanece como rascunho na loja, o link oficial de instalação ficará sinalizado como "Em breve".',
+        note: 'A versão 0.3.4 está publicada em acesso antecipado. A interface está em português do Brasil.',
       },
       {
         id: 'fixar-icone',
@@ -781,7 +782,7 @@ export const ptBR: Dictionary = {
       downloadedMessage: 'Arquivo .txt gerado e baixado localmente.',
       officialChannelButton: 'Abrir canal oficial de suporte',
       officialChannelPending:
-        'O canal direto de e-mail será ativado na configuração oficial antes da publicação. Enquanto isso, copie o relato ou salve o arquivo .txt.',
+        'Se o canal de suporte estiver indisponível, copie o relato ou salve o arquivo .txt.',
       validationTitleRequired: 'Informe um título para o relato antes de copiar ou baixar.',
       validationDescRequired: 'Preencha a descrição antes de copiar ou baixar.',
       validationBrowserRequired: 'Selecione o navegador utilizado.',
