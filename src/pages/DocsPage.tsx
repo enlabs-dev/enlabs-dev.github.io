@@ -1,4 +1,5 @@
 import React, {useMemo, useState} from 'react';
+import {OnboardingGallery} from '../components/OnboardingGallery';
 import {ArrowRight, Search, ExternalLink} from 'lucide-react';
 import {webMemoryProduct} from '../config/site';
 import type {DocTopic} from '../i18n/types';
@@ -46,7 +47,7 @@ export function DocsPage() {
 
       {/* Page Header */}
       <header className="max-w-3xl border-b border-[var(--border)] pb-8">
-        <p className="font-mono text-[12.5px] text-[var(--accent)]">WebMemory · v0.3.4</p>
+        <p className="font-mono text-[12.5px] text-[var(--accent)]">WebMemory · v0.3.5</p>
         <h1 className="mt-2 text-[clamp(2rem,3.6vw,2.75rem)] font-bold leading-tight text-[var(--text-primary)]">
           {t.docs.title}
         </h1>
@@ -64,6 +65,8 @@ export function DocsPage() {
           </Notice>
         )}
       </header>
+
+      <OnboardingGallery />
 
       {/* Main Documentation Grid */}
       <div className="mt-10 grid gap-10 lg:grid-cols-12">

@@ -16,7 +16,7 @@ export function PrivacyPolicyPage() {
   const metaRows = [
     {label: t.privacy.metaLabels.product, value: webMemoryProduct.name},
     {label: t.privacy.metaLabels.publisher, value: siteConfig.brandName},
-    {label: t.privacy.metaLabels.version, value: webMemoryProduct.version, mono: true},
+    {label: t.privacy.metaLabels.version, value: '0.3.4–' + webMemoryProduct.version, mono: true},
     {label: t.privacy.metaLabels.responsible, value: siteConfig.legal.responsibleName},
     {label: t.privacy.metaLabels.contact, value: displayEmail, isEmail: emailActive},
     {label: t.privacy.metaLabels.lastUpdated, value: siteConfig.legal.privacyLastUpdated},

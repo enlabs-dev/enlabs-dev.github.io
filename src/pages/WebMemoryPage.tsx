@@ -113,7 +113,7 @@ export function WebMemoryPage() {
         </div>
       </section>
 
-      {/* Complete 15 Real Features of v0.3.4 */}
+      {/* Complete 15 Real Features of v0.3.5 */}
       <section className="border-y border-[var(--border)] bg-[var(--bg-surface)] py-18 sm:py-22">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">

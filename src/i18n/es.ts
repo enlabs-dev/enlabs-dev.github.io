@@ -14,7 +14,7 @@ export const es: Dictionary = {
     webmemory: {
       title: 'WebMemory — Notas en Sitios, Recordatorios y Checklists | EN Labs',
       description:
-        'Crea notas flotantes, checklists y recordatorios directamente en los sitios web que utilizas. Almacenamiento local, sin registro obligatorio. Versión 0.3.4.',
+        'Crea notas flotantes, checklists y recordatorios directamente en los sitios web que utilizas. Almacenamiento local, sin registro obligatorio. Versión 0.3.5.',
     },
     docs: {
       title: 'Documentación y Tutorial de WebMemory | EN Labs',
@@ -24,12 +24,12 @@ export const es: Dictionary = {
     changelog: {
       title: 'Changelog de WebMemory — Historial de Versiones | EN Labs',
       description:
-        'Consulta la evolución de WebMemory desde la versión 0.1 hasta la v0.3.4 Early Access, enfocada en confiabilidad, privacidad local y refinamiento visual.',
+        'Consulta la evolución de WebMemory desde la versión 0.1 hasta la v0.3.5 Early Access, enfocada en confiabilidad, privacidad local y refinamiento visual.',
     },
     privacy: {
       title: 'Política de Privacidad — WebMemory | EN Labs',
       description:
-        'Política de Privacidad oficial de la extensión WebMemory (v0.3.4), desarrollada por EN Labs. Conoce el tratamiento local de datos y permisos.',
+        'Política de Privacidad oficial de la extensión WebMemory (v0.3.5), desarrollada por EN Labs. Conoce el tratamiento local de datos y permisos.',
     },
     support: {
       title: 'Soporte — EN Labs',
@@ -55,7 +55,7 @@ export const es: Dictionary = {
     interfaceDemoLabel: 'Demostración interactiva de interfaz',
     extensionLanguageNoticeTitle: 'Idioma de la extensión en esta versión',
     extensionLanguageNoticeBody:
-      'Este sitio institucional está disponible en portugués, inglés y español. La interfaz de la extensión WebMemory en la versión 0.3.4 está disponible actualmente en portugués de Brasil.',
+      'Este sitio institucional está disponible en portugués, inglés y español. La interfaz de la extensión WebMemory en la versión 0.3.5 está disponible actualmente en portugués de Brasil.',
     comingSoonCws: 'Próximamente en Chrome Web Store',
     installCws: 'Instalar gratis',
     reviewCws: 'Valorar en Chrome Web Store',
@@ -98,7 +98,7 @@ export const es: Dictionary = {
         'Desarrollamos productos digitales que hacen tu rutina más simple, organizada y productiva. Herramientas útiles, interfaces intuitivas y tecnología pensada para las personas.',
       primaryCta: 'Explorar productos',
       secondaryCta: 'Conocer EN Labs',
-      demoCaption: 'Demostración interactiva · WebMemory v0.3.4',
+      demoCaption: 'Demostración interactiva · WebMemory v0.3.5',
       demoUrl: 'docs.ejemplo.org/guia-referencia',
       demoPageTitle: 'Documentación del proyecto — Revisión semanal',
       demoNoteTitle: 'Revisión de esta página',
@@ -197,14 +197,14 @@ export const es: Dictionary = {
       ],
       howToUseCta: 'Cómo utilizar',
       draftNote:
-        'WebMemory v0.3.4 se encuentra en preparación como borrador en Chrome Web Store. El enlace oficial de instalación se activará aquí en cuanto se confirme la publicación.',
+        'WebMemory v0.3.5 se encuentra en preparación como borrador en Chrome Web Store. El enlace oficial de instalación se activará aquí en cuanto se confirme la publicación.',
     },
     interactiveDemo: {
       kicker: 'Demostración interactiva',
       title: 'Explora cómo funciona WebMemory en la práctica.',
       subtitle:
-        'Las vistas a continuación son demostraciones interactivas de interfaz basadas exclusivamente en las funcionalidades reales de la versión 0.3.4.',
-      badge: 'Demostración de interfaz · v0.3.4',
+        'Las vistas a continuación son demostraciones interactivas de interfaz basadas exclusivamente en las funcionalidades reales de la versión 0.3.5.',
+      badge: 'Demostración de interfaz · v0.3.5',
       tabs: [
         {id: 'notes', label: 'Notas y alcances'},
         {id: 'panel', label: 'Panel lateral y filtros'},
@@ -317,10 +317,10 @@ export const es: Dictionary = {
       },
     },
     featuresList: {
-      kicker: 'Funcionalidades de la versión 0.3.4',
+      kicker: 'Funcionalidades de la versión 0.3.5',
       title: 'Todo lo disponible hoy en WebMemory.',
       subtitle:
-        'Solo funcionalidades realmente implementadas en la versión 0.3.4, diseñadas para claridad y control local.',
+        'Solo funcionalidades realmente implementadas en la versión 0.3.5, diseñadas para claridad y control local.',
       items: [
         {
           number: '01',
@@ -403,7 +403,7 @@ export const es: Dictionary = {
       kicker: 'Privacidad en esta versión',
       title: 'Tus datos permanecen en tu navegador.',
       subtitle:
-        'Transparencia directa sobre cómo la versión 0.3.4 almacena y gestiona tus anotaciones.',
+        'Transparencia directa sobre cómo la versión 0.3.5 almacena y gestiona tus anotaciones.',
       points: [
         {
           title: 'Almacenamiento local en el navegador',
@@ -436,9 +436,9 @@ export const es: Dictionary = {
       kicker: 'Acceso anticipado',
       title: 'Construido paso a paso con feedback real.',
       paragraphs: [
-        'WebMemory se encuentra actualmente en fase Early Access (versión 0.3.4), con todas las funcionalidades actuales disponibles de forma gratuita.',
+        'WebMemory se encuentra actualmente en fase Early Access (versión 0.3.5), con todas las funcionalidades actuales disponibles de forma gratuita.',
         'Los reportes y sugerencias de los usuarios orientan directamente las próximas mejoras del producto.',
-        'Nota: en la versión actual (0.3.4), la interfaz de la extensión está disponible en portugués de Brasil.',
+        'Nota: en la versión actual (0.3.5), la interfaz de la extensión está disponible en portugués de Brasil.',
       ],
       supportCta: 'Enviar feedback o reportar problema',
       changelogCta: 'Ver historial de versiones',
@@ -451,7 +451,7 @@ export const es: Dictionary = {
           id: 'free',
           question: '¿WebMemory es gratuito?',
           answer:
-            'Sí. En la versión actual de Acceso Anticipado (0.3.4), todas las funcionalidades disponibles son gratuitas y no requieren registro.',
+            'Sí. En la versión actual de Acceso Anticipado (0.3.5), todas las funcionalidades disponibles son gratuitas y no requieren registro.',
         },
         {
           id: 'storage',
@@ -508,7 +508,7 @@ export const es: Dictionary = {
     breadcrumb: 'Ayuda y Documentación',
     title: 'Documentación de WebMemory',
     subtitle:
-      'Guías claras para instalar, configurar y aprovechar cada funcionalidad disponible en la versión 0.3.4.',
+      'Guías claras para instalar, configurar y aprovechar cada funcionalidad disponible en la versión 0.3.5.',
     searchPlaceholder: 'Buscar tema en la documentación...',
     allCategories: 'Todos los temas',
     categories: [
@@ -538,9 +538,9 @@ export const es: Dictionary = {
           'Abre la ficha oficial de WebMemory en Chrome Web Store.',
           'Haz clic en "Añadir a Chrome" (o el botón equivalente en tu navegador).',
           'Revisa los permisos solicitados y confirma la instalación.',
-          'Sigue el tutorial inicial integrado para dar los primeros pasos.',
+          'Sigue el tutorial visual de cinco pasos. Puedes avanzar, retroceder, omitirlo o volver a abrirlo desde Ajuda e feedback.',
         ],
-        note: 'La versión 0.3.4 está publicada en acceso anticipado. La interfaz de la extensión está en portugués de Brasil.',
+        note: 'La versión 0.3.5 está publicada en acceso anticipado. La interfaz de la extensión está en portugués de Brasil.',
       },
       {
         id: 'fixar-icone',
@@ -624,7 +624,7 @@ export const es: Dictionary = {
           'Indica la fecha y hora del aviso.',
           'Guarda el recordatorio para recibir una notificación local cuando llegue el momento.',
         ],
-        note: 'Los recordatorios requieren el navegador abierto y notificaciones habilitadas. Los recordatorios recurrentes no están disponibles en la v0.3.4.',
+        note: 'Los recordatorios requieren el navegador abierto y notificaciones habilitadas. Los recordatorios recurrentes no están disponibles en la v0.3.5.',
       },
       {
         id: 'painel-lateral',
@@ -696,7 +696,7 @@ export const es: Dictionary = {
         title: 'Exportar e importar respaldos',
         summary: 'Guarda copias locales de tus notas en formato JSON.',
         paragraphs: [
-          'Como la versión 0.3.4 almacena los datos localmente en el navegador, se recomienda exportar respaldos JSON periódicos antes de cambiar de equipo, perfil o reinstalar la extensión.',
+          'Como la versión 0.3.5 almacena los datos localmente en el navegador, se recomienda exportar respaldos JSON periódicos antes de cambiar de equipo, perfil o reinstalar la extensión.',
         ],
         steps: [
           'Abre el panel general y accede a la sección de Respaldo.',
@@ -739,7 +739,7 @@ export const es: Dictionary = {
       featureTitle: 'Sugerir una funcionalidad',
       featureDesc: 'Comparte ideas útiles para futuras actualizaciones de WebMemory.',
       docsTitle: 'Consultar documentación',
-      docsDesc: 'Guías paso a paso sobre cada recurso de WebMemory v0.3.4.',
+      docsDesc: 'Guías paso a paso sobre cada recurso de WebMemory v0.3.5.',
       faqTitle: 'Preguntas frecuentes',
       faqDesc: 'Respuestas claras sobre almacenamiento local, respaldos y compatibilidad.',
       cwsTitle: 'Soporte de Chrome Web Store',
@@ -793,12 +793,18 @@ export const es: Dictionary = {
     title: 'Historial de Actualizaciones — WebMemory',
     subtitle:
       'Registro cronológico de las versiones ya implementadas de WebMemory. Solo se listan entregas reales.',
-    scopeNote: 'Versión actual: 0.3.4 (Early Access). La interfaz de la extensión está disponible en portugués de Brasil.',
+    scopeNote: 'Versión actual: 0.3.5 (Early Access). La interfaz de la extensión está disponible en portugués de Brasil.',
     entries: [
+      {
+        version: 'v0.3.5',
+        title: 'First Experience',
+        tag: "Última versión",
+        summary: "Tutorial visual de bienvenida de cinco pasos y centro de ayuda separado.",
+        highlights: ["Guía visual para fijar la extensión, autorizar un sitio y crear la primera nota.", "Capturas reales con destacados, navegación por pasos y opción de omitir.", "Centro de ayuda independiente con tutorial y canales oficiales.", "Sin permisos nuevos ni cambios en el almacenamiento de notas."],
+      },
       {
         version: 'v0.3.4',
         title: 'Early Access',
-        tag: 'Versión actual',
         summary:
           'Centro de ayuda, tutorial inicial, política de privacidad, feedback local y preparación para publicación.',
         highlights: [
@@ -927,7 +933,7 @@ export const es: Dictionary = {
         title: 'Almacenamiento',
         paragraphs: [
           'La información permanece en el almacenamiento local del perfil del navegador.',
-          'La versión 0.3.4 no posee servidor propio para almacenar notas, sincronización en la nube, registro obligatorio ni transmisión automática del contenido de las anotaciones.',
+          'Las versiones 0.3.4 y 0.3.5 no poseen servidor propio para almacenar notas, sincronización en la nube, registro obligatorio ni transmisión automática del contenido de las anotaciones.',
           'La extensión no proporciona cifrado propio de los datos almacenados.',
         ],
       },

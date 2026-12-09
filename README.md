@@ -1,6 +1,6 @@
 # EN Labs — Site Institucional
 
-Site institucional estático da **EN Labs**, estúdio independente de desenvolvimento de extensões para navegadores, softwares e ferramentas digitais de produtividade, incluindo a landing page, documentação, changelog e política de privacidade oficial do **WebMemory (v0.3.4)**.
+Site institucional estático da **EN Labs**, estúdio independente de desenvolvimento de extensões para navegadores, softwares e ferramentas digitais de produtividade, incluindo a landing page, documentação, changelog e política de privacidade oficial do **WebMemory (v0.3.5)**.
 
 ## Características técnicas
 
@@ -95,7 +95,7 @@ npm run preview
 
 ## Configuração de produção
 
-O WebMemory v0.3.4 está publicado em acesso antecipado; a configuração atual está descrita abaixo.
+O WebMemory v0.3.5 está publicado em acesso antecipado; a configuração atual está descrita abaixo.
 
 1. **Arquivo `src/config/site.ts`**:
    - `siteConfig.domain`: já configurado para `https://enlabs-dev.github.io`.
@@ -117,3 +117,8 @@ O WebMemory v0.3.4 está publicado em acesso antecipado; a configuração atual 
 ## Publicação inicial — enlabs-dev.github.io
 
 Envie o conteúdo deste ZIP para a raiz do repositório público `enlabs-dev/enlabs-dev.github.io`, incluindo `.github/workflows/deploy.yml`. Em Settings > Pages, escolha GitHub Actions. Depois execute Deploy EN Labs to GitHub Pages na aba Actions, se necessário. O workflow usa Node 24, npm install (o projeto não contém lockfile) e VITE_BASE_PATH=/ . Os links de instalação, suporte e avaliações da loja estão configurados. A compilação não foi validada localmente por indisponibilidade do registro npm. Confira o nome legal já presente no projeto antes de publicar, pois o repositório é público.
+
+
+## Atualização 0.3.5 — First Experience
+
+Inclui galeria visual de cinco passos na documentação, changelog nos três idiomas e escopo da política de privacidade 0.3.4–0.3.5 (revisão de 09/12/2026). As artes anteriores permanecem identificadas como capturas da v0.3.4. Publicar esta atualização do site quando a v0.3.5 estiver disponível na Chrome Web Store. Nenhuma alteração no workflow, domínio ou permissões da extensão.

@@ -42,7 +42,7 @@ export function HomeHeroComposition() {
   return (
     <div className="relative">
       <div className="mb-4 flex flex-wrap items-center gap-2">
-        <SmallBadge>WebMemory v0.3.4</SmallBadge>
+        <SmallBadge>WebMemory</SmallBadge>
         <SmallBadge>{t.webmemory.slogan}</SmallBadge>
       </div>
 
@@ -104,7 +104,7 @@ export function WebMemoryProductCardVisual() {
 type ExplorerTab = 'notes' | 'panel' | 'reminders' | 'data';
 
 export function WebMemoryFeatureExplorer() {
-  const {t} = useI18n();
+  const {locale, t} = useI18n();
   const demo = t.webmemory.interactiveDemo;
   const [activeTab, setActiveTab] = useState<ExplorerTab>('notes');
 
@@ -146,8 +146,8 @@ export function WebMemoryFeatureExplorer() {
         id: 'data' as const,
         label: demo.tabs[3]?.label ?? 'Data',
         icon: Database,
-        image: demoImages.help,
-        alt: 'WebMemory help center presentation image',
+        image: demoImages.recovery,
+        alt: 'WebMemory reminders, history and recovery presentation image',
         title: demo.dataTab.historyTitle,
         description: demo.dataTab.backupDesc,
         bullets: demo.dataTab.versions.map(
@@ -234,7 +234,7 @@ export function WebMemoryFeatureExplorer() {
                       ? 'Dashboard'
                       : activeTab === 'reminders'
                         ? 'Recovery'
-                        : 'Help'}
+                        : 'Recovery'}
                 </p>
               </div>
               <div className="rounded-xl border border-[var(--border)] bg-[var(--bg-surface)] p-3 dark:bg-[var(--bg-surface)]/60">
@@ -253,7 +253,7 @@ export function WebMemoryFeatureExplorer() {
       <div className="border-t border-[var(--border)] bg-[var(--bg-subtle)] px-4 py-3 text-[12px] text-[var(--text-secondary)] sm:px-6">
         <span className="inline-flex items-center gap-1.5">
           <Monitor className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
-          Materiais do kit oficial de publicação do WebMemory v0.3.4 integrados ao site.
+          {({ 'pt-BR': 'Capturas do kit original v0.3.4; recursos principais preservados na v0.3.5.', en: 'Original v0.3.4 screenshots; core features remain in v0.3.5.', es: 'Capturas originales v0.3.4; funciones principales conservadas en v0.3.5.' })[locale]}
         </span>
       </div>
     </div>

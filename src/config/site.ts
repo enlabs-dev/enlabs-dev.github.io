@@ -1,7 +1,7 @@
 /**
  * Centralized configuration for EN Labs and its products.
  *
- * WebMemory 0.3.4 is publicly listed in the Chrome Web Store.
+ * WebMemory 0.3.5 is publicly listed in the Chrome Web Store.
  */
 
 export type Locale = 'pt-BR' | 'en' | 'es';
@@ -41,7 +41,7 @@ export const siteConfig = {
     /** Legal name of the person responsible for WebMemory & EN Labs */
     responsibleName: 'Emannuel Noleto',
     /** Official last updated date for the WebMemory Privacy Policy */
-    privacyLastUpdated: '08/12/2026',
+    privacyLastUpdated: '09/12/2026',
     /** Fallback placeholder if supportEmail is ever cleared */
     supportEmailPlaceholder: 'enlabs.support@gmail.com',
   },
@@ -56,7 +56,7 @@ export const productsConfig: ProductConfig[] = [
     id: 'webmemory',
     slug: 'webmemory',
     name: 'WebMemory',
-    version: '0.3.4',
+    version: '0.3.5',
     status: 'early-access',
     interfaceLanguage: 'pt-BR',
     route: '/webmemory/',
